@@ -1,0 +1,6 @@
+name: lab04_dart_basics
+description: Практична робота 4. Основи мови Dart (облік оцінок студентів).
+publish_to: none
+version: 1.0.0
+environment:
+  sdk: ^3.0.0
